@@ -27,7 +27,7 @@ Why first: every company uses them, and they teach you to think in rows and colu
 
 ## Step 2: SQL
 
-Why: most company data lives in databases, and SQL is the most asked-for skill in data analyst job posts.
+Why: most company data lives in databases, and SQL is one of the skills data analyst job posts ask for most.
 
 - `SELECT`, `WHERE`, `ORDER BY`, then `GROUP BY` and `HAVING`.
 - `JOIN`s: inner and left, and what goes wrong when keys repeat.
