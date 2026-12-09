@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this in teaching, a paper or a report, please cite it as below."
+title: "data-analyst-roadmap"
+abstract: "Data Analyst Roadmap 2027: a free step-by-step path (spreadsheets, SQL, Python/pandas, statistics, Power BI, portfolio) with free practice labs and cheat sheets"
+type: software
+authors:
+  - family-names: Koryakin
+    given-names: Omar
+repository-code: "https://github.com/Omar-Koryakin/data-analyst-roadmap"
+url: "https://omar-koryakin.github.io"
+license: MIT
+date-released: "2026-12-09"
