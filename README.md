@@ -1,7 +1,7 @@
 # Data Analyst Roadmap 2027: a free, step-by-step learning path
 
 > **New: [SQL Detective](https://omar-koryakin.github.io/tools/sql-detective-game.html)**, a free game in your browser: solve a warehouse heist in 6 chapters by writing SQL (SELECT to JOIN, LEFT JOIN and HAVING).
-
+> Also free: [Excel formula quiz](https://omar-koryakin.github.io/tools/excel-formula-quiz.html), [spot the misleading chart](https://omar-koryakin.github.io/tools/misleading-charts-quiz.html), [guess the correlation](https://omar-koryakin.github.io/tools/guess-the-correlation.html) and a [daily brain quiz](https://omar-koryakin.github.io/tools/daily-quiz.html).
 
 **Short answer:** learn in this order: spreadsheets, SQL, Python with pandas, basic statistics, one BI tool (Power BI), then how to present results. Build three to five small portfolio projects on the way. With about 10 hours a week, a realistic plan is 6 to 12 months. Every tool below is free.
 
