@@ -5,7 +5,7 @@
 
 **Short answer:** learn in this order: spreadsheets, SQL, Python with pandas, basic statistics, one BI tool (Power BI), then how to present results. Build three to five small portfolio projects on the way. With about 10 hours a week, a realistic plan is 6 to 12 months. Every tool below is free.
 
-I'm Omar Koryakin, a quality manager and engineer. Analysing data is a large part of my day job, and I've taught almost 40,000 people online since 2021. This is the order I'd follow if I started again, with free practice for every step.
+I'm Omar Koryakin, a quality manager and engineer. Analysing data is a large part of my day job, and I've taught tens of thousands of people online since 2021. This is the order I'd follow if I started again, with free practice for every step.
 
 ## The path at a glance
 
